@@ -76,6 +76,7 @@ This configuration is optimized for modern Node.js applications and includes the
 | [`noUnusedLocals`][noUnusedLocals]                         | `true`  | Report errors on unused local variables                       |
 | [`noUnusedParameters`][noUnusedParameters]                 | `true`  | Report errors on unused function parameters                   |
 | [`useUnknownInCatchVariables`][useUnknownInCatchVariables] | `false` | Use `any` type for catch clause variables (for compatibility) |
+| [`noUncheckedIndexedAccess`][noUncheckedIndexedAccess]     | `true`  | Add `undefined` to types when accessing via an index |
 
 ### 🔧 Transpilation Settings
 
@@ -125,6 +126,7 @@ Apache 2.0
 [noUnusedLocals]: https://www.typescriptlang.org/tsconfig#noUnusedLocals
 [noUnusedParameters]: https://www.typescriptlang.org/tsconfig#noUnusedParameters
 [useUnknownInCatchVariables]: https://www.typescriptlang.org/tsconfig#useUnknownInCatchVariables
+[noUncheckedIndexedAccess]: https://www.typescriptlang.org/tsconfig/#noUncheckedIndexedAccess
 [removeComments]: https://www.typescriptlang.org/tsconfig#removeComments
 [newLine]: https://www.typescriptlang.org/tsconfig#newLine
 [verbatimModuleSyntax]: https://www.typescriptlang.org/tsconfig#verbatimModuleSyntax
